@@ -1,8 +1,8 @@
 class Applebookscli < Formula
   desc "Native CLI for querying and safely updating Apple Books data"
   homepage "https://github.com/chiimagnus/AppleBooksCLI"
-  url "https://github.com/chiimagnus/AppleBooksCLI/releases/download/v0.5.0/chiimagnus-applebookscli-0.5.0.tgz"
-  sha256 "38b00b83151c50eea3e76babf231ab417b19b0111f9bacfd05acde19bee3dde1"
+  url "https://github.com/chiimagnus/AppleBooksCLI/releases/download/v0.5.1/chiimagnus-applebookscli-0.5.1.tgz"
+  sha256 "59081833006e9b2e335d7f78d8fbe048705115f9484f2d73a15d8778247b2890"
   license "AGPL-3.0-only"
 
   depends_on arch: :arm64
