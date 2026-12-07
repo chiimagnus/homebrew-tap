@@ -1,8 +1,8 @@
 class Applemapscli < Formula
   desc "Native Apple Maps CLI with ordered multi-stop routes"
   homepage "https://github.com/chiimagnus/AppleMapsCLI"
-  url "https://github.com/chiimagnus/AppleMapsCLI/releases/download/v0.1.0/applemaps-macos-arm64.tar.gz"
-  sha256 "21f8887fba048d57465158ab3bb466a54efdba256d2bbcdd3dc4f2912d8929ea"
+  url "https://github.com/chiimagnus/AppleMapsCLI/releases/download/v0.1.1/applemaps-macos-arm64.tar.gz"
+  sha256 "0407c0f8330c291928320b0ba597a54d842a025ddc95488e261162eaa7bdbfdf"
   license "MIT"
 
   depends_on arch: :arm64
