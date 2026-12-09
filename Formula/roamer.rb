@@ -1,8 +1,8 @@
 class Roamer < Formula
   desc "CLI automation for Apple Vision Pro Simulator"
   homepage "https://github.com/chiimagnus/Roamer"
-  url "https://github.com/chiimagnus/Roamer/releases/download/v0.3.0/roamer-macos-arm64.tar.gz"
-  sha256 "fdfaf7f31951439f8235719eece8cdc35b7262b78586cab36181bfe4dd182c82"
+  url "https://github.com/chiimagnus/Roamer/releases/download/v0.4.0/roamer-macos-arm64.tar.gz"
+  sha256 "0e7673cd7f47524dadaccb04f6f34b1b7e281d65f664f567509e484754477c92"
   license "AGPL-3.0-only"
 
   depends_on arch: :arm64
